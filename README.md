@@ -17,15 +17,32 @@
 - Makefile（用于编译项目）
 
 ## 📂 项目结构
-guess_game/ ├── main.c ├── GuessNumber.c ├── MakeNumber.c ├── IsRight.c ├── IsValidNum.c ├── *.h ├── Makefile.win └── README.md
+
+```text
+guess_game/
+├── main.c
+├── GuessNumber.c / .h
+├── MakeNumber.c / .h
+├── IsRight.c / .h
+├── IsValidNum.c / .h
+├── guess.h
+├── Makefile.win
+└── README.md
+```
 
 ## ▶️ 如何运行
 
+需要安装 GCC（MinGW）或 Dev-C++。
+
 ### 方法一：使用 Dev-C++
-1. 打开 DEV cpp
-2. 使用本项目的代码，点击运行
+1. 使用 Dev-C++ 打开本项目目录。
+2. 点击“编译并运行”。
 
 ### 方法二：使用命令行编译
+
 ```bash
 gcc main.c GuessNumber.c MakeNumber.c IsRight.c IsValidNum.c -o guess_game
 ./guess_game
+```
+
+> `Makefile.win` 由 Dev-C++ 生成，内含本机 Dev-C++ 的绝对路径；换机器时建议直接用上面的 `gcc` 命令或重新生成 Makefile。
